@@ -5,7 +5,7 @@ Universidad Nacional del Altiplano Puno — Ingeniería de Sistemas — IX ciclo
 
 ## Integrantes
 - GRUBER COAQUIRA, Gian Carlos
-- MAGUIÑA CUTIPA, Luis Antonio
+- FLORES MAMANI, Adams Freddy
 
 ## Contenido del repositorio
 
